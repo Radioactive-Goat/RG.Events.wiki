@@ -10,6 +10,7 @@ Implemented an Event Debugger (IMGUI) editor window for checking out registered 
 Known issues: Too many to list out without feeling ashamed.
 
 ## V0.9.0
+- BIIIIIIIG jump in version number cause I think this project is close to 1.0 and is super stable
 - New Event Debugger using the UITK. 
 - Timestamps in the Invoke Stack.
 - Added some editor only code in runtime scripts.
